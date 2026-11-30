@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Frans Paradise Merch: Tees &amp; Caps from Bonaire</title>
-<meta name="description" content="Frans Paradise kids tees in six colours and caps, from the windsurf shack at Sorobon, Lac Bay, Bonaire. Order on WhatsApp and pick what's in stock.">
+<title>Frans Paradise Merch: Bonaire Sail, Tees &amp; Caps</title>
+<meta name="description" content="The Point-7 Rush 1 Bonaire edition sail, kids tees in six colours and caps, from the windsurf shack at Sorobon, Lac Bay, Bonaire. Order on WhatsApp and pick what's in stock.">
 <link rel="canonical" href="https://fransparadise.com/merch.html">
 <link rel="icon" href="img/icon-48.png" sizes="48x48">
 <link rel="apple-touch-icon" href="img/icon-180.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Frans Paradise Bonaire">
 <meta property="og:url" content="https://fransparadise.com/merch.html">
-<meta property="og:title" content="Frans Paradise Merch: Tees &amp; Caps from Bonaire">
-<meta property="og:description" content="Frans Paradise kids tees in six colours and caps, from the windsurf shack at Sorobon, Lac Bay, Bonaire. Order on WhatsApp and pick what's in stock.">
+<meta property="og:title" content="Frans Paradise Merch: Bonaire Sail, Tees &amp; Caps">
+<meta property="og:description" content="The Point-7 Rush 1 Bonaire edition sail, kids tees in six colours and caps, from the windsurf shack at Sorobon, Lac Bay, Bonaire. Order on WhatsApp and pick what's in stock.">
 <meta property="og:image" content="https://fransparadise.com/img/taty-air.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="fonts/DMSans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -65,6 +65,19 @@ h2{font:400 clamp(2.4rem,4.6vw,3.6rem)/.95 "Anton",Impact,sans-serif;text-transf
 .price span{font-size:14px;color:var(--ink-2)}
 .facts{list-style:none;padding:0;margin-top:22px;display:flex;flex-wrap:wrap;gap:8px}
 .facts li{display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border-radius:999px;background:rgba(14,143,154,.1);color:var(--teal-dk);font-size:13.5px;font-weight:500}
+
+/* Bonaire sail */
+.bsail{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0;background:#111;color:#fff;border-radius:24px;overflow:hidden}
+.bsail .pic{min-height:420px;position:relative}
+.bsail .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.bsail .body{padding:44px 44px 40px;display:flex;flex-direction:column;justify-content:center;gap:14px}
+.bsail h3{font:400 clamp(2.2rem,4vw,3.2rem)/.95 "Anton";text-transform:uppercase}
+.bsail h3 span{color:var(--canary)}
+.bsail p{color:rgba(255,255,255,.8);max-width:38ch}
+.bsail .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.bsail .ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.5)}
+.bsail .ghost:hover{background:rgba(255,255,255,.08)}
+@media (max-width:900px){.bsail{grid-template-columns:1fr}.bsail .pic{min-height:0;aspect-ratio:4/3}.bsail .body{padding:28px 24px 30px}}
 
 /* Caps */
 .caps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
@@ -126,6 +139,7 @@ h2{font:400 clamp(2.4rem,4.6vw,3.6rem)/.95 "Anton",Impact,sans-serif;text-transf
     <ul id="menu">
       <li><a href="lessons.html">Lessons</a></li>
       <li><a href="rentals.html">Rentals</a></li>
+      <li><a href="new.html">New</a></li>
       <li><a href="about.html">About</a></li>
       <li><a href="reviews.html">Reviews</a></li>
       <li><a href="news.html">News</a></li>
@@ -150,13 +164,28 @@ h2{font:400 clamp(2.4rem,4.6vw,3.6rem)/.95 "Anton",Impact,sans-serif;text-transf
       <h1>Take the <span>good vibes</span> home</h1>
     </div>
     <div>
-      <p>Tees and caps from the shack on Sorobon Bay. Message us on WhatsApp with what you like and we'll tell you what's in stock.</p>
+      <p>Tees, caps and our own Bonaire sail from the shack on Sorobon Bay. Message us on WhatsApp with what you like and we'll tell you what's in stock.</p>
       <p class="note"><i class="ph ph-whatsapp-logo"></i>No online checkout yet. Every button opens WhatsApp with your pick already typed out.</p>
     </div>
   </div>
 </section>
 
-<section class="sec" id="caps">
+<section class="sec" id="sail">
+  <div class="wrap">
+    <div class="sec-head"><h2>The Bonaire sail</h2><p>Our own edition, made by Point-7. Only at the shack.</p></div>
+    <article class="bsail">
+      <div class="pic"><img src="img/new/rush-logo.webp" alt="Rush 1 Bonaire edition sail panels with the red star and The Frans Paradise logo" loading="lazy"></div>
+      <div class="body">
+        <h3>Rush 1 <span>Bonaire</span></h3>
+        <p>The 2027 Point-7 Rush 1 in Bonaire flag colours, with our logo on the panels. A short run, sold here and nowhere else.</p>
+        <div class="price"><b>Ask us</b><span style="color:rgba(255,255,255,.7)">sizes and price on WhatsApp</span></div>
+        <div class="acts"><a class="btn" data-wa="Hi Taty! I'm interested in the Rush 1 Bonaire edition sail. Which sizes do you have, and what's the price?" href="https://wa.me/5997850514">Order</a><a class="btn ghost" href="new.html">See the sail</a></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="sec" id="caps" style="padding-top:0">
   <div class="wrap">
     <div class="sec-head"><h2>Caps</h2><p>Shade for the beach, straight from the shelf at the shack.</p></div>
     <div class="caps">
@@ -223,12 +252,13 @@ h2{font:400 clamp(2.4rem,4.6vw,3.6rem)/.95 "Anton",Impact,sans-serif;text-transf
       </div>
       <div><h2>Explore</h2><ul>
         <li><a href="lessons.html">Lessons</a></li><li><a href="rentals.html">Rentals</a></li><li><a href="about.html">About</a></li>
-        <li><a href="reviews.html">Reviews</a></li><li><a href="hall-of-fame.html">Hall of Fame</a></li><li><a href="news.html">News &amp; Events</a></li><li><a href="contact.html">Contact</a></li><li><a href="merch.html">Merch</a></li>
+        <li><a href="reviews.html">Reviews</a></li><li><a href="hall-of-fame.html">Hall of Fame</a></li><li><a href="news.html">News &amp; Events</a></li><li><a href="contact.html">Contact</a></li><li><a href="merch.html">Merch</a></li><li><a href="new.html">Bonaire sail</a></li>
       </ul></div>
       <div><h2>Contact</h2><ul>
         <li><i class="ph ph-map-pin"></i>Sorobon Bay, Lac Bay, Bonaire</li>
         <li><a data-wa="Hi Taty!" href="https://wa.me/5997850514"><i class="ph ph-phone"></i>+599 785 0514</a></li>
         <li><a href="mailto:info@fransparadise.com"><i class="ph ph-envelope-simple"></i>info@fransparadise.com</a></li>
+        <li><a href="mailto:tatyfrans@hotmail.com"><i class="ph ph-envelope-simple"></i>tatyfrans@hotmail.com</a></li>
         <li><i class="ph ph-clock"></i>Every day, 9:00 to 18:00</li>
       </ul></div>
       <div><h2>Follow us</h2><div class="social">
