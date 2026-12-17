@@ -30,7 +30,9 @@
   {"@type":"Offer","name":"Windsurf equipment set, full day","price":"75","priceCurrency":"USD"},
   {"@type":"Offer","name":"Slalom set, full day","price":"100","priceCurrency":"USD"},
   {"@type":"Offer","name":"Wind foil and board, full day","price":"110","priceCurrency":"USD"},
-  {"@type":"Offer","name":"Wing set, full day","price":"120","priceCurrency":"USD"}]}}
+  {"@type":"Offer","name":"Wing set, full day","price":"120","priceCurrency":"USD"},
+  {"@type":"Offer","name":"Wing foil board and foil, 1 hour","price":"30","priceCurrency":"USD"},
+  {"@type":"Offer","name":"Wing only, full day","price":"50","priceCurrency":"USD"}]}}
 </script>
 <style>
 /* Rentals: a rental board. Photo hero, then one dark price table you can scan in seconds. */
@@ -54,6 +56,9 @@
 .rates td.na{color:rgba(255,255,255,.25);font-size:1.2rem}
 .rates td .lbl{display:none}
 .rates .book{text-align:right}
+.rates-note{margin-top:16px;color:var(--ink-2);font-size:15px;max-width:70ch}
+.rates-note b{color:var(--ink)}
+.rates-h{font:400 clamp(1.8rem,3vw,2.4rem)/1 var(--big);text-transform:uppercase;margin:56px 0 20px}
 .rates .book a{min-height:40px;padding:0 14px;font-size:14px}
 
 .extras3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:34px}
@@ -259,6 +264,27 @@
         </tbody>
       </table>
     </div>
+    <p class="rates-note rv">Wing set for longer: $120 a day for the first 3 days, $90 a day for days 4 to 6, $85 a day for days 7 to 9, then $70 a day. That's $360 for 3 days, $630 for 6, $885 for 9 and $1,095 for 12.</p>
+
+    <h3 class="rates-h rv">Wing foil gear on its own</h3>
+    <div class="rates rv" id="rates-wing">
+      <table>
+        <caption class="skip">Wing foil gear rental prices per piece</caption>
+        <thead><tr><th scope="col">Gear</th><th scope="col">1 hour</th><th scope="col">Extra hour</th><th scope="col">Full day</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><b>Board + foil</b><span>Foil board with the foil on</span></th>
+            <td><span class="lbl">1 hour</span>$30</td><td><span class="lbl">Extra hour</span>$10</td><td><span class="lbl">Full day</span>$70</td></tr>
+          <tr><th scope="row"><b>Board only</b><span>Wing foil board</span></th>
+            <td><span class="lbl">1 hour</span>$20</td><td><span class="lbl">Extra hour</span>$10</td><td><span class="lbl">Full day</span>$45</td></tr>
+          <tr><th scope="row"><b>Foil only</b><span>Bring your own board</span></th>
+            <td><span class="lbl">1 hour</span>$20</td><td><span class="lbl">Extra hour</span>$10</td><td><span class="lbl">Full day</span>$45</td></tr>
+          <tr><th scope="row"><b>Wing only</b><span>Bring your own board and foil</span></th>
+            <td><span class="lbl">1 hour</span>$20</td><td><span class="lbl">Extra hour</span>$10</td><td><span class="lbl">Full day</span>$50</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="rates-note rv">Helmet, vest or leash: $5 each.</p>
+    <p class="rates-note rv"><b>Damage cover:</b> $15 a day or $75 a week. Without it, you pay for any damage to our gear caused on purpose or by carelessness.</p>
 
   </div>
 </section>
@@ -268,8 +294,8 @@
   <div class="wrap">
     <div class="sec-head rv"><h2 class="h2">Our gear</h2><p>What's in the rack at the shack. No reservations: come down and we pick the right size for you.</p></div>
     <details class="gg rv" open>
-      <summary><span class="gg-t">Beginner gear</span><span class="gg-n">1 models</span><span class="gg-thumbs" aria-hidden="true"><img src="img/gear/alfa.webp" alt="" loading="lazy"></span><i class="ph ph-plus" aria-hidden="true"></i></summary>
-      <p class="gg-intro">The big, stable board from our lessons. First time on the water? Start here.</p>
+      <summary><span class="gg-t">Beginner gear</span><span class="gg-n">2 models</span><span class="gg-thumbs" aria-hidden="true"><img src="img/gear/alfa.webp" alt="" loading="lazy"><img src="img/gear/now.webp" alt="" loading="lazy"></span><i class="ph ph-plus" aria-hidden="true"></i></summary>
+      <p class="gg-intro">The big, stable board and light sail from our lessons. First time on the water? Start here.</p>
       <div class="gg-grid">
       <article class="gc">
         <div class="gc-pic"><img src="img/gear/alfa.webp" alt="Duotone Alfa HD" loading="lazy"></div>
@@ -278,8 +304,19 @@
           <h3>Alfa HD</h3>
           <p class="gc-kind">Beginner windsurf board, Heavy Duty Edition</p>
           
-          <ul class="gc-sizes" aria-label="Sizes in litres"><li>210</li><li class="u">Sizes, L</li></ul>
-          <ul class="gc-pts"><li>210 L: wide, stable and easy to stand on</li><li>The board we use in our beginner lessons</li></ul>
+          <ul class="gc-sizes" aria-label="Sizes in litres"><li>210</li><li>240</li><li class="u">Sizes, L</li></ul>
+          <ul class="gc-pts"><li>210 and 240 L: wide, stable and easy to stand on</li><li>The board we use in our beginner lessons</li></ul>
+        </div>
+      </article>
+      <article class="gc">
+        <div class="gc-pic"><img src="img/gear/now.webp" alt="Duotone NOW" loading="lazy"></div>
+        <div class="gc-b">
+          <p class="gc-brand">Duotone</p>
+          <h3>NOW</h3>
+          <p class="gc-kind">Learning sail</p>
+          
+          <p class="gc-kind">Sizes: ask us</p>
+          <ul class="gc-pts"><li>Light and easy to pull out of the water</li><li>For kids and first-timers</li></ul>
         </div>
       </article>
       </div>
@@ -289,23 +326,23 @@
       <p class="gg-intro">Duotone and Point-7 sails, rigged and ready on the beach.</p>
       <div class="gg-grid">
       <article class="gc">
-        <div class="gc-pic"><img src="img/gear/hero.webp" alt="Duotone Super_Hero" loading="lazy"></div>
+        <div class="gc-pic"><img src="img/gear/hero.webp" alt="Duotone Super_Hero SLS" loading="lazy"></div>
         <div class="gc-b">
           <p class="gc-brand">Duotone</p>
-          <h3>Super_Hero</h3>
+          <h3>Super_Hero SLS</h3>
           <p class="gc-kind">Wave sail</p>
           
-          <ul class="gc-sizes" aria-label="Sizes in square metres"><li>3.4</li><li class="u">Sizes, m²</li></ul>
+          <ul class="gc-sizes" aria-label="Sizes in square metres"><li>2.9</li><li>3.4</li><li class="u">Sizes, m²</li></ul>
           <ul class="gc-pts"><li>Made for waves in every condition</li><li>Balanced, easy to control pull</li></ul>
         </div>
       </article>
       <article class="gc">
-        <div class="gc-pic"><img src="img/gear/duke.webp" alt="Duotone Duke" loading="lazy"></div>
+        <div class="gc-pic"><img class="cw on" data-c="0" src="img/gear/duke-red.webp" alt="Duotone Duke, 2027 red" loading="lazy"><img class="cw" data-c="1" src="img/gear/duke.webp" alt="Duotone Duke, purple" loading="lazy"></div>
         <div class="gc-b">
           <p class="gc-brand">Duotone</p>
           <h3>Duke</h3>
           <p class="gc-kind">Wave and bump &amp; jump sail</p>
-          
+          <div class="gc-sw" role="group" aria-label="Colours"><button type="button" class="sw on" data-c="0" style="--c:#e8424a" aria-pressed="true" aria-label="2027 red"></button><button type="button" class="sw" data-c="1" style="--c:#6a2fb0" aria-pressed="false" aria-label="Purple"></button><span>2027 red</span></div>
           <ul class="gc-sizes" aria-label="Sizes in square metres"><li>4.2</li><li>4.5</li><li>5.0</li><li class="u">Sizes, m²</li></ul>
           <ul class="gc-pts"><li>5 battens for a big wind range</li><li>Neutral, light feel in the hands</li></ul>
         </div>
@@ -368,7 +405,7 @@
       </div>
     </details>
     <details class="gg rv">
-      <summary><span class="gg-t">Windsurf boards</span><span class="gg-n">7 models</span><span class="gg-thumbs" aria-hidden="true"><img src="img/gear/eagle.webp" alt="" loading="lazy"><img src="img/gear/blitz.webp" alt="" loading="lazy"><img src="img/gear/falcon-dlab.webp" alt="" loading="lazy"><img src="img/gear/ultra-freewave.webp" alt="" loading="lazy"><img src="img/gear/white-tiger.webp" alt="" loading="lazy"></span><i class="ph ph-plus" aria-hidden="true"></i></summary>
+      <summary><span class="gg-t">Windsurf boards</span><span class="gg-n">8 models</span><span class="gg-thumbs" aria-hidden="true"><img src="img/gear/eagle.webp" alt="" loading="lazy"><img src="img/gear/blitz.webp" alt="" loading="lazy"><img src="img/gear/falcon-dlab.webp" alt="" loading="lazy"><img src="img/gear/ultra-freewave.webp" alt="" loading="lazy"><img src="img/gear/skate.webp" alt="" loading="lazy"></span><i class="ph ph-plus" aria-hidden="true"></i></summary>
       <p class="gg-intro">From big, stable freeride boards to slalom and wave.</p>
       <div class="gg-grid">
       <article class="gc">
@@ -405,14 +442,25 @@
         </div>
       </article>
       <article class="gc">
-        <div class="gc-pic"><img src="img/gear/ultra-freewave.webp" alt="Duotone Ultra FreeWave" loading="lazy"></div>
+        <div class="gc-pic"><img src="img/gear/ultra-freewave.webp" alt="Duotone Ultra FreeWave 2.0 SLS" loading="lazy"></div>
         <div class="gc-b">
           <p class="gc-brand">Duotone</p>
-          <h3>Ultra FreeWave</h3>
+          <h3>Ultra FreeWave 2.0 SLS</h3>
           <p class="gc-kind">Freewave board</p>
           
           <ul class="gc-sizes" aria-label="Sizes in litres"><li>84</li><li>94</li><li class="u">Sizes, L</li></ul>
           <ul class="gc-pts"><li>Waves, freestyle and bump &amp; jump</li><li>Huge wind range</li></ul>
+        </div>
+      </article>
+      <article class="gc">
+        <div class="gc-pic"><img src="img/gear/skate.webp" alt="Duotone Skate D/LAB" loading="lazy"></div>
+        <div class="gc-b">
+          <p class="gc-brand">Duotone</p>
+          <h3>Skate D/LAB</h3>
+          <p class="gc-kind">Freestyle board</p>
+          
+          <ul class="gc-sizes" aria-label="Sizes in litres"><li>86</li><li>91</li><li class="u">Sizes, L</li></ul>
+          <ul class="gc-pts"><li>Compact and loose for spins and tricks</li><li>Lots of pop off the tail</li></ul>
         </div>
       </article>
       <article class="gc">
