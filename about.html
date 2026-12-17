@@ -96,7 +96,7 @@
 /* Story: tall photo of Taty left, story and stats right */
 .story2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:56px;align-items:center}
 .s2-photo{margin:0;position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 30px 70px rgba(0,0,0,.18)}
-.s2-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+.s2-photo img,.s2-photo video{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
 .s2-photo::after{content:"";position:absolute;inset:55% 0 0;background:linear-gradient(0deg,rgba(0,0,0,.55),transparent)}
 .s2-photo figcaption{position:absolute;left:22px;bottom:20px;z-index:1;color:#fff;font-size:14px}
 .s2-photo figcaption b{display:block;font:400 40px/1 var(--script);color:#fff;margin-bottom:2px}
@@ -192,7 +192,7 @@
 
 <section class="sec">
   <div class="wrap story2">
-    <figure class="s2-photo rv"><img src="img/windfoil.webp" alt="A rider flying on a wind foil across Lac Bay" loading="lazy"><figcaption><b>Lac Bay</b>Home water</figcaption></figure>
+    <figure class="s2-photo rv"><video autoplay muted loop playsinline preload="metadata" poster="video/lacbay-loop-poster.jpg" aria-label="Lac Bay from the air: a windsurfer crossing the clear turquoise shallows, mangroves on the horizon"><source src="video/lacbay-loop.mp4" type="video/mp4"></video><figcaption><b>Lac Bay</b>Home water</figcaption></figure>
     <div class="s2-text rv">
       <h2 class="h2">The story</h2>
       <p class="s2-lead">Lac Bay raised a lot of us. Frans Paradise is how we share it.</p>
